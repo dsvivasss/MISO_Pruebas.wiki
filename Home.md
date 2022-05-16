@@ -1,3 +1,29 @@
+#  Resemble.js vs Backstop.js
+
+## Resemble.js
+
+
+### Ventajas
+* Resemble mantiene una imagen base que compara contra diferentes pantallazos que se toman durante el ejercicio de las pruebas.
+* En caso de encontrar alguna diferencia mayor al nivel de tolerancia permitido, el test fallará.
+
+### Desventajas
+* Dado que realiza una comparación pixel por pixel, requiere un mayor esfuerzo del programador para organizar el código.
+***
+
+## Backstop.js
+
+
+### Ventajas
+* Soporta varios puertos de ejecución de pruebas.
+* Es fácil de configurar y correr los casos de prueba.
+* Es útil para reportar errores de UI.
+
+### Desventajas
+* Es necesario que el entorno de pruebas comparta los mismos fixures que la referencia, ya que al comparar los pantallazos se requiere que el resultado de la prueba sea predecible. 
+***
+
+
 #  Kraken vs Cypress
 
 ## Cypress
@@ -28,8 +54,3 @@
 * Se debe instalar adb para instalarlo
 * La ventana no brinda trazabilidad del proceso ejecutado
 ***
-
-
-#  Resemble.js vs Cypress
-
-## Cypress
